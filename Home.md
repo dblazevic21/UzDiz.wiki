@@ -13,6 +13,8 @@
 - Komanda ITAP -> Pokazuje statuse sada za aranžmane
 - Komanda IRTA -> Pokazuje nove statuse dodane
 
+![dijagram_zadaca_02](https://github.com/dblazevic21/UzDiz/blob/main/slike/FinitoGrafSBackground.png)
+
 ##### New
 - Komanda OTA -> Otkazuje aranžman i stavlja sve njene rezervacije na otkazano
 - Komanda IP -> Postavlja ispis na kronološki ili obrnuto kronološki slijed
@@ -34,3 +36,5 @@
 - UPTAR oznaka -> Ukidanje svih pretplata na tom aranžmanu
 
 - Chain of Responsibility za komande, spremanje, ...
+
+![dijagram_zadaca_03](https://github.com/dblazevic21/UzDiz/blob/main/slike/UzDizZadaca3.drawio.png)
